@@ -71,3 +71,4 @@ extensions/*
 !extensions/simple-blog/.output
 extensions/simple-blog/dist
 releases
+myfiles
